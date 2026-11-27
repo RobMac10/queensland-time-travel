@@ -519,7 +519,7 @@
       });
     });
     cr.appendChild(u); kids.push(cr);
-    kids.push(p('By Robin McKean. Historical details come from the sources listed on each era’s Sources page.'));
+    kids.push(p('Historical details come from the sources listed on each era’s Sources page.'));
     setPage('About this app', kids);
   }
   function viewCountry() {
@@ -596,7 +596,7 @@
     else viewHub();
   }
   foot.appendChild(p('This app may contain names and images of deceased Aboriginal, Torres Strait Islander and South Sea Islander people. The people in the stories are invented. The real history is in the panels, with its sources.'));
-  foot.appendChild(p('By Robin McKean. No tracking, no cookies. Nothing you do is sent anywhere.'));
+  foot.appendChild(p('No tracking, no cookies. Nothing you do is sent anywhere.'));
   window.addEventListener('hashchange', route);
   route();
 })();

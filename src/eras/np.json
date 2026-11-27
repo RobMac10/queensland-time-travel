@@ -75,17 +75,8 @@
   }
  },
  "sourcesIntro": null,
- "imageNote": "The only image in the app is one photograph from 1864. It is in the public domain in Australia and shows men who have died. You can choose whether to view it. There are no AI images and no drawings made for this app.",
+ "imageNote": "The images in this app are old photographs in the public domain. There are no AI images and no drawings made for this app.",
  "images": {
-  "troopers": {
-   "file": "images/native-mounted-police-rockhampton-1864.jpg",
-   "alt": "A black and white photograph of an officer, a camp sergeant and troopers of the Native Mounted Police standing in two rows at Rockhampton in 1864.",
-   "caption": "Lieutenant George Murray and his detachment of Native Mounted Police at Rockhampton, 1864. The back row shows Trooper Carbine, Lieutenant Murray, a second lieutenant and a camp sergeant whose names are not recorded, and Corporal Michael. The front row shows Troopers Barney, Hector, Goondallie, Balantyne and Patrick. These are the names used for the men in the force. Photograph held by the Queensland Police Museum, public domain.",
-   "credit": "",
-   "url": "https://commons.wikimedia.org/wiki/File:Queensland_Native_Police_1864.jpg",
-   "people": true,
-   "summary": "the 1864 photograph of Native Mounted Police at Rockhampton (it shows men who have died)"
-  },
   "quay": {
    "file": "images/rockhampton-quay-1864.jpg",
    "alt": "A black and white photograph of a river bank with ships tied up at a wharf. A few low buildings stand beside a wide dirt street on the right, and a verandah post stands in the front left.",
