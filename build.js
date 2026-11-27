@@ -61,7 +61,7 @@ function out(dir, mode) {
   fs.writeFileSync(path.join(dir, 'data.js'), 'window.QTT=' + JSON.stringify(D) + ';\n');
   fs.writeFileSync(path.join(dir, 'app.js'), codeMode(fs.readFileSync(path.join(src, 'app.js'), 'utf8'), mode));
   let h = htmlMode(fs.readFileSync(path.join(src, 'index.html'), 'utf8'), mode);
-  h = h.replace('<meta name="theme-color"', '<meta name="robots" content="noindex">\n<meta name="theme-color"');
+  h = h.replace('<meta name="theme-color"', '<meta name="robots" content="noindex, nofollow">\n<meta name="theme-color"');
   fs.writeFileSync(path.join(dir, 'index.html'), h);
   fs.copyFileSync(path.join(src, 'styles.css'), path.join(dir, 'styles.css'));
   fs.mkdirSync(path.join(dir, 'images'), { recursive: true });
