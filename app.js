@@ -69,11 +69,12 @@
     if (im.credit) cap.appendChild(document.createTextNode(im.credit + '. '));
     cap.appendChild(link(im.url, 'Image page', null, true));
     f.appendChild(cap);
+    if (im.note) f.appendChild(el('p', { 'class': 'small', text: im.note }));
     return f;
   }
   function credit(id, key) {
     var im = E[id].images[key];
-    return el('p', { 'class': 'bcredit' }, [document.createTextNode(im.caption + (im.credit ? ' ' + im.credit + '. ' : ' ')), link(im.url, 'Image page', null, true)]);
+    return el('p', { 'class': 'bcredit' }, [document.createTextNode(im.caption + (im.credit ? ' ' + im.credit + '. ' : ' ')), link(im.url, 'Image page', null, true)].concat(im.note ? [document.createTextNode(' ' + im.note)] : []));
   }
   
 
